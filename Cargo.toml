@@ -1,0 +1,8 @@
+[package]
+edition = "2024"
+name = "hyprklayout"
+version = "0.1.0"
+
+[dependencies]
+anyhow = "1.0.102"
+trie = "0.3.0"
